@@ -1,16 +1,17 @@
 # 📧 Spam Mail Detection using Machine Learning
 
-A machine learning project that classifies SMS messages as **Spam** or **Ham (Not Spam)** using **TF-IDF Vectorization** and **Logistic Regression**.
+A Machine Learning project that classifies SMS messages as **Spam** or **Ham (Not Spam)** using **TF-IDF Vectorization** and **Logistic Regression**. This project demonstrates the complete machine learning workflow, from data preprocessing and feature extraction to model training and prediction.
 
 ---
 
 ## 🚀 Features
 
-- Detects Spam and Ham messages
-- Text preprocessing using TF-IDF Vectorization
-- Logistic Regression classifier
-- Trained on the SMS Spam Collection dataset
-- Interactive prediction example in the notebook
+- Detects whether an SMS message is **Spam** or **Ham**
+- Text preprocessing and cleaning
+- TF-IDF Vectorization for feature extraction
+- Logistic Regression classification model
+- Model and vectorizer saved using Pickle
+- Interactive prediction with custom user input
 
 ---
 
@@ -21,7 +22,7 @@ A machine learning project that classifies SMS messages as **Spam** or **Ham (No
 - NumPy
 - Scikit-learn
 - Google Colab
-- Jupyter Notebook
+- Pickle
 
 ---
 
@@ -44,37 +45,49 @@ spam-mail-detection/
 
 ## 🔄 Machine Learning Workflow
 
-1. Load and explore the dataset
-2. Clean and preprocess the data
-3. Convert text into numerical features using TF-IDF
+1. Load the SMS Spam Collection dataset
+2. Clean and preprocess the text data
+3. Convert labels (Spam/Ham) into numerical values
 4. Split the dataset into training and testing sets
-5. Train a Logistic Regression model
-6. Evaluate model accuracy
-7. Predict whether a message is Spam or Ham
+5. Transform text using TF-IDF Vectorization
+6. Train a Logistic Regression model
+7. Evaluate model performance
+8. Predict whether new messages are Spam or Ham
+
+---
+
+## 📊 Dataset
+
+This project uses the **SMS Spam Collection Dataset**, which contains labeled SMS messages categorized as:
+
+- **Ham** – Legitimate messages
+- **Spam** – Unwanted promotional or fraudulent messages
 
 ---
 
 ## 📦 Installation
 
-Clone the repository:
+### Clone the repository
 
 ```bash
 git clone https://github.com/Aberam26/spam-mail-detection.git
 ```
 
-Go to the project folder:
+### Navigate to the project folder
 
 ```bash
 cd spam-mail-detection
 ```
 
-Install the required packages:
+### Install the required packages
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Open and run:
+### Open the notebook
+
+Run the following notebook in **Google Colab** or **Jupyter Notebook**:
 
 ```text
 spam-mail-prediction.ipynb
@@ -84,16 +97,27 @@ spam-mail-prediction.ipynb
 
 ## 📸 Output
 
-*A prediction screenshot will be added here.*
+> Add your prediction screenshot here after creating the `images` folder.
+
+```markdown
+![Prediction](images/prediction.png)
+```
 
 ---
 
 ## 📈 Future Improvements
 
-- Build a Streamlit web application
-- Deploy the model online
-- Improve accuracy with advanced ML models
-- Support email spam detection
+- Develop a Streamlit web application
+- Deploy the model to the cloud
+- Improve accuracy using advanced ML algorithms
+- Extend support to Email Spam Detection
+- Build a REST API for real-time predictions
+
+---
+
+## 📌 Requirements
+
+The required Python libraries are listed in `requirements.txt`.
 
 ---
 
@@ -102,3 +126,7 @@ spam-mail-prediction.ipynb
 **Mahes Aberam**
 
 - GitHub: https://github.com/Aberam26
+
+---
+
+⭐ **If you found this project useful, consider giving it a star on GitHub!**
